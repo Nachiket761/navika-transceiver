@@ -1,0 +1,14 @@
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+*.lck
+fp-info-cache
+*.net
+*.erc
+*.drc
+*.rpt
+*-cache.lib
+.DS_Store
+Thumbs.db
+desktop.ini
